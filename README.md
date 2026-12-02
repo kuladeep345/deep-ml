@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**6** solved · 5 problems · 0 labs · 0 math · 1 intuition
+**7** solved · 6 problems · 0 labs · 0 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,6 +12,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Add a Per-Group Average Column with GroupBy Transform](https://www.deep-ml.com/problems/1136) | easy | 2026-12-02 | [solution](problems/1136-add-a-per-group-average-column-with-groupby-transform) |
 | [Add Columns Computed from Other Columns](https://www.deep-ml.com/problems/2322) | easy | 2026-12-02 | [solution](problems/2322-add-columns-computed-from-other-columns) |
 | [Coefficient of Variation per Group with Small-Sample Correction](https://www.deep-ml.com/problems/2236) | easy | 2026-12-02 | [solution](problems/2236-coefficient-of-variation-per-group-with-small-sample-correction) |
 | [First Look at a Table: Shape, Types, Missing Values and Unique Counts](https://www.deep-ml.com/problems/2319) | easy | 2026-12-02 | [solution](problems/2319-first-look-at-a-table-shape-types-missing-values-and-unique-counts) |
