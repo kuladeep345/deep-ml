@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**13** solved · 12 problems · 0 labs · 0 math · 1 intuition
+**14** solved · 12 problems · 0 labs · 1 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -24,6 +24,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Sort a Table and Take the Top Rows per Group](https://www.deep-ml.com/problems/2321) | easy | 2026-12-02 | [solution](problems/2321-sort-a-table-and-take-the-top-rows-per-group) |
 | [Work with Dates: Parse, Take Parts and Measure Gaps](https://www.deep-ml.com/problems/2323) | easy | 2026-12-04 | [solution](problems/2323-work-with-dates-parse-take-parts-and-measure-gaps) |
 | [Filter, Group, and Aggregate a DataFrame (Top-10 by Metric)](https://www.deep-ml.com/problems/1127) | medium | 2026-12-03 | [solution](problems/1127-filter-group-and-aggregate-a-dataframe-top-10-by-metric) |
+
+## Math
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Training Error, Test Error and the Bayes Rate](https://www.deep-ml.com/math-problems/104) | medium | 2026-12-04 | [solution](math/0104-training-error-test-error-and-the-bayes-rate) |
 
 ## Intuition
 
