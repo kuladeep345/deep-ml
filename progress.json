@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:02:30.244Z",
+  "generated_at": "2026-12-04T13:10:09.710Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -191,6 +191,17 @@
       "path": "math/0080-loocv-vs-k-fold-the-bias-variance-of-k",
       "first_solved_at": "2026-12-04T13:02:29.801Z",
       "last_pushed_at": "2026-12-04T13:02:29.801Z"
+    },
+    "math:31": {
+      "kind": "math",
+      "id": "31",
+      "title": "Regularization and Generalization",
+      "difficulty": "medium",
+      "category": "Bias-variance and L2 penalty",
+      "url": "https://www.deep-ml.com/math-problems/31",
+      "path": "math/0031-regularization-and-generalization",
+      "first_solved_at": "2026-12-04T13:10:09.081Z",
+      "last_pushed_at": "2026-12-04T13:10:09.081Z"
     }
   }
 }
