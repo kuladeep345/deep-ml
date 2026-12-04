@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:09:34.293Z",
+  "generated_at": "2026-12-04T13:02:30.244Z",
   "items": {
     "intuition:fair-share": {
       "kind": "intuition",
@@ -180,6 +180,17 @@
       "path": "math/0104-training-error-test-error-and-the-bayes-rate",
       "first_solved_at": "2026-12-04T12:09:33.795Z",
       "last_pushed_at": "2026-12-04T12:09:33.795Z"
+    },
+    "math:80": {
+      "kind": "math",
+      "id": "80",
+      "title": "LOOCV vs $k$-Fold: the Bias-Variance of $k$",
+      "difficulty": "medium",
+      "category": "Statistical Inference",
+      "url": "https://www.deep-ml.com/math-problems/80",
+      "path": "math/0080-loocv-vs-k-fold-the-bias-variance-of-k",
+      "first_solved_at": "2026-12-04T13:02:29.801Z",
+      "last_pushed_at": "2026-12-04T13:02:29.801Z"
     }
   }
 }
